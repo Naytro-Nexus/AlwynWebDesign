@@ -1,16 +1,14 @@
 <main>
   <h1>Shop</h1>
-
+<br/>
   {{#each products}}
-    <div class="row">
-      <div class="col-sm-4">
-        <div class="card" style="width: 18rem;">
+    <div class="card-deck">
+        <div class="card">
           <img class="card-img-top" src="{{image}}" alt="{{alt}}" />
           <div class="card-body">
-            <h5 class="card-header">{{name}}</h5>
+            <h5 class="card-title">{{name}}</h5>
             <p class="card-text">Product ID: {{id}}</p>
             <h6 class="card-text">Category: {{category}}</h6>
-
             <p class="card-text">Price: {{euro price}}</p>
             <button
               class="btn btn-primary"
@@ -18,10 +16,8 @@
               data-add-to-cart="{{id}}"
             >Add to cart</button>
           </div>
-
         </div>
       </div>
     </div>
-    <br />
   {{/each}}
 </main>

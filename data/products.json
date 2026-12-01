@@ -5,7 +5,7 @@
     "category": "Coffee",
     "description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
     "price": 10.5,
-    "image": "/images/products/placeholder.jpg",
+    "image": "/images/products/placeholder.svg",
     "alt": "Placeholder image for Morning Blend Coffee"
   },
   {
@@ -14,7 +14,7 @@
     "category": "Coffee",
     "description": "Bold and rich, roasted for espresso machines and moka pots. 250g whole beans.",
     "price": 13.95,
-    "image": "/images/products/placeholder.jpg",
+    "image": "/images/products/placeholder.svg",
     "alt": "Placeholder image for Dark Roast Espresso"
   },
   {
@@ -23,7 +23,7 @@
     "category": "Coffee",
     "description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
     "price": 11.0,
-    "image": "/images/products/placeholder.jpg",
+    "image": "/images/products/placeholder.svg",
     "alt": "Placeholder image for Decaf Colombian"
   },
   {
@@ -32,7 +32,7 @@
     "category": "Coffee",
     "description": "Light roast with bright citrus and floral notes. 250g whole beans.",
     "price": 15.5,
-    "image": "/images/products/placeholder.jpg",
+    "image": "/images/products/placeholder.svg",
     "alt": "Placeholder image for Ethiopian Single Origin"
   },
   {
@@ -41,7 +41,7 @@
     "category": "Brewing",
     "description": "Hand-glazed dripper that brews one perfect cup at a time.",
     "price": 24.0,
-    "image": "/images/products/placeholder.jpg",
+    "image": "/images/products/placeholder.svg",
     "alt": "Placeholder image for Ceramic Pour-Over"
   },
   {
@@ -50,7 +50,7 @@
     "category": "Brewing",
     "description": "Classic 8-cup French press with a stainless steel filter.",
     "price": 29.99,
-    "image": "/images/products/placeholder.jpg",
+    "image": "/images/products/placeholder.svg",
     "alt": "Placeholder image for Glass Cafetière"
   },
   {
@@ -59,7 +59,7 @@
     "category": "Brewing",
     "description": "Adjustable ceramic burrs for anything from espresso to cold brew.",
     "price": 39.0,
-    "image": "/images/products/placeholder.jpg",
+    "image": "/images/products/placeholder.svg",
     "alt": "Placeholder image for Hand Coffee Grinder"
   },
   {
@@ -68,7 +68,7 @@
     "category": "Brewing",
     "description": "1 litre stovetop kettle with a slim spout for precise pouring.",
     "price": 34.5,
-    "image": "/images/products/placeholder.jpg",
+    "image": "/images/products/placeholder.svg",
     "alt": "Placeholder image for Gooseneck Kettle"
   },
   {
@@ -77,7 +77,7 @@
     "category": "Accessories",
     "description": "Double-walled, leak-proof and keeps coffee hot for 6 hours.",
     "price": 18.5,
-    "image": "/images/products/placeholder.jpg",
+    "image": "/images/products/placeholder.svg",
     "alt": "Placeholder image for Travel Mug"
   },
   {
@@ -86,7 +86,7 @@
     "category": "Accessories",
     "description": "Milk/Coffee frother for lattes and cappuccinos. Battery operated.",
     "price": 14.5,
-    "image": "/images/products/placeholder.jpg",
+    "image": "/images/products/placeholder.svg",
     "alt": "Placeholder image for Frother"
   }
 ]

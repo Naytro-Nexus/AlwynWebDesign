@@ -79,6 +79,15 @@
     "price": 18.5,
     "image": "/images/products/product-9.svg",
     "alt": "Placeholder image for Travel Mug"
+  },
+  {
+    "id": "10",
+    "name": "Frother",
+    "category": "Accessories",
+    "description": "Milk/Coffee frother for lattes and cappuccinos. Battery operated.",
+    "price": 14.5,
+    "image": "public/images/products/product-10.jpg", 
+    "alt": "Image for Frother"
   }
 
 ]

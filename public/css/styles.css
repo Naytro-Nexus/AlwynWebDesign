@@ -30,7 +30,14 @@ p {
     color: blue;
 }
 
+/* Product Cart Styles */
+.card-deck {
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
 
-
-
-
+.card-deck .card {
+    margin-bottom: 1rem;
+    flex: 0 0 auto;
+    width: 18rem;
+}

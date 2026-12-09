@@ -1,7 +1,8 @@
 <main>
   <h1>Shop</h1>
-  {{#each products}}
-  {{> _productCart}}
-  {{/each}}
+  <div class="card-deck">
+    {{#each products}}
+    {{> _productCart}}
+    {{/each}}
   </div>
 </main>

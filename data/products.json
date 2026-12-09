@@ -70,23 +70,5 @@
     "price": 34.5,
     "image": "/images/products/placeholder.svg",
     "alt": "Placeholder image for Gooseneck Kettle"
-  },
-  {
-    "id": "9",
-    "name": "Travel Mug",
-    "category": "Accessories",
-    "description": "Double-walled, leak-proof and keeps coffee hot for 6 hours.",
-    "price": 18.5,
-    "image": "/images/products/placeholder.svg",
-    "alt": "Placeholder image for Travel Mug"
-  },
-  {
-    "id": "10",
-    "name": "Frother",
-    "category": "Accessories",
-    "description": "Milk/Coffee frother for lattes and cappuccinos. Battery operated.",
-    "price": 14.5,
-    "image": "/images/products/placeholder.svg",
-    "alt": "Placeholder image for Frother"
   }
 ]

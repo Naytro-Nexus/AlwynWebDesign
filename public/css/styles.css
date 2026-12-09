@@ -1,8 +1,16 @@
 html,
 body {
-    width: 90%;
+    width: 100%;
     margin: 0 auto;
     padding: 0px;
+}
+
+nav {
+    background-color: rgb(188, 241, 243);
+    border-bottom: 1px solid #1e1e2e;
+    padding: 1rem 3rem;
+    display: flex;
+    align-items: center;
 }
 
 nav ul {
@@ -31,13 +39,4 @@ p {
 }
 
 /* Product Cart Styles */
-.card-deck {
-    flex-wrap: wrap;
-    justify-content: space-around;
-}
 
-.card-deck .card {
-    margin-bottom: 1rem;
-    flex: 0 0 auto;
-    width: 18rem;
-}

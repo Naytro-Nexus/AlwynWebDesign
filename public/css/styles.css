@@ -5,33 +5,9 @@ body {
     padding: 0px;
 }
 
-nav {
-    background-color: rgb(188, 241, 243);
-    border-bottom: 1px solid #1e1e2e;
-    padding: 1rem 3rem;
-    display: flex;
-    align-items: center;
-}
-
-nav ul {
-    list-style: none;
-    padding-left: 0;
-}
-
-nav li {
-    display: inline;
-
-}
-
 .active {
-    color: white;
-    background-color: green;
-    padding: 0.5em;
-}
+    text-decoration: underline;
 
-nav ul li a:hover {
-    color: white;
-    background-color: rgb(100, 0, 27);
 }
 
 p {
@@ -44,3 +20,4 @@ p {
     height: 180px;
     object-fit: cover;
 }
+

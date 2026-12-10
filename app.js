@@ -47,7 +47,7 @@ app.get('/', (req, res) => {
   // set active for navigation
   state={home:true}
   // set specifics for <head>
-  head={title: "Home - Week 1"}
+  head={title: "Home"}
   // pass object to to render in "index"
   res.render('index', {state, head});
   // send this to terminal where node app is running
@@ -58,10 +58,18 @@ app.get('/', (req, res) => {
 // contact route
 app.get('/contact', (req, res) => {
     state={contact : true}
-    head={title:"Contact - Week 1"}
+    head={title:"Contact"}
     res.render('contact', { state, head});
     console.log('contact')
   });
+
+  // about route
+  app.get('/about', (req, res) => {
+  state={about:true}
+  head={title:"About"}
+  res.render('about', {state, head});
+  console.log('about')
+});
 
 
 // shop route - lists every product
@@ -72,6 +80,7 @@ app.get('/shop', (req, res) => {
   // the view loops over it with {{#each products}}
   res.render('shop', { state, head, products });
 });
+
 
 // product detail route - :id is a route parameter
 // e.g. /product/3 gives req.params.id === '3'

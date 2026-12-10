@@ -71,6 +71,14 @@ app.get('/contact', (req, res) => {
   console.log('about')
 });
 
+// user route
+app.get('/user', (req, res) => {
+  state={user:true}
+  head={title:"User"}
+  res.render('user', {state, head});
+  console.log('user')
+});
+
 
 // shop route - lists every product
 app.get('/shop', (req, res) => {

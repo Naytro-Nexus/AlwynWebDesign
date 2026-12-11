@@ -1,10 +1,10 @@
 <nav id="top" class="navbar navbar-expand-lg bg-body-tertiary" style="border-bottom: 1px solid #000000;">
      <div class="container-fluid">
-          <a class="navbar-brand" href="/">[SHOP NAME]</a>
+          <a class="navbar-brand" href="/">HOME BREW</a>
 
           <div class="d-flex align-items-center order-2 order-lg-3 ms-auto"> 
-               <a class="nav-link me-4 {{#if state.user}}active{{/if}}" href="/user"><i class="bi bi-person-circle"></i></a>
-               <a class="nav-link me-4 {{#if state.cart}}active{{/if}}" href='/cart'><i class="bi bi-cart"></i> (<span
+               <a class="nav-link me-3 {{#if state.user}}active{{/if}}" href="/user"><i class="bi bi-person-circle"></i></a>
+               <a class="nav-link me-3 {{#if state.cart}}active{{/if}}" href='/cart'><i class="bi bi-cart"></i> (<span
                          data-cart-count>0</span>)</a>
 
                <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse"
@@ -18,7 +18,7 @@
                     <a class="nav-link {{#if state.home}}active{{/if}}" href="/">Home</a>
                     <a class="nav-link {{#if state.shop}}active{{/if}}" href="/shop">Shop</a>
                     <a class="nav-link {{#if state.contact}}active{{/if}}" href="/contact">Contact</a>
-                    <a class="nav-link {{#if state.about}}active{{/if}}" href="/about">About</a>
+                    <a class="nav-link me-2 {{#if state.about}}active{{/if}}" href="/about">About</a>
                </div>
           </div>
      </div>

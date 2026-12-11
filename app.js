@@ -124,6 +124,7 @@ app.get('/checkout', (req, res) => {
 });
 
 
+
 // sends the product list as JSON so cart.js can look up
 // names, prices and images for the ids stored in the cart
 // e.g. GET /api/products returns the whole products array

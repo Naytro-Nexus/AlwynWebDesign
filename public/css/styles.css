@@ -5,17 +5,12 @@ body {
     padding: 0px;
 }
 
-/* .active {
-    text-decoration: underline;
-
-} */
-
 p {
     color: blue;
 }
 
-/* Product Cart Styles */
 
+/* Product Cart Styles */
 .card-img-top {
     height: 180px;
     object-fit: cover;

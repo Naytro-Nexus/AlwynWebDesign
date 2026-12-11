@@ -1,5 +1,9 @@
 <main class="container">
   <h1>Shop</h1>
+  <button class="btn btn-dark" data-filter="all">All</button>
+  <button class="btn btn-outline-dark" data-filter="Beans">Beans</button>
+  <button class="btn btn-outline-dark" data-filter="Gear">Gear</button>
+  <br><br>
   <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
     {{#each products}}
     {{> _productCart}}

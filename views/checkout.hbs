@@ -1,0 +1,27 @@
+<main>
+    <div class="container container-medium">
+        <div class="py-5">
+            <h1>Checkout</h1>
+
+            <h2 class="h5 mt-4">Order summary</h2>
+            <div id="checkout-summary"></div>
+
+            <h2 class="h5 mt-4">Delivery details</h2>
+            <form onsubmit="return false">
+                <div class="mb-3">
+                    <label for="fullName">Full name <span class="text-danger" aria-hidden="true">*</span></label>
+                    <input type="text" class="form-control" id="fullName" required>
+                </div>
+                <div class="mb-3">
+                    <label for="address">Address <span class="text-danger" aria-hidden="true">*</span></label>
+                    <input type="text" class="form-control" id="address" required>
+                </div>
+                <div class="mb-3">
+                    <label for="checkoutEmail">Email <span class="text-danger" aria-hidden="true">*</span></label>
+                    <input type="email" class="form-control" id="checkoutEmail" required>
+                </div>
+                <button type="submit" class="btn btn-dark w-100">Place order</button>
+            </form>
+        </div>
+    </div>
+</main>

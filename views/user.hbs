@@ -21,7 +21,7 @@
                             <input type="email" class="form-control" id="loginEmail" required>
                         </div>
                         <div class="mb-3">
-                            <label for="loginPassword">Password</label>
+                            <label for="loginPassword" class="form-label">Password</label>
                             <input type="password" class="form-control" id="loginPassword" required>
                         </div>
                         <button class="btn btn-dark w-100" type="submit">Login</button>
@@ -31,16 +31,19 @@
                 <div class="tab-pane fade" id="register">
                     <form onsubmit="return false">
                         <div class="mb-3">
-                            <label for="registerName">Name</label>
+                            <label for="registerName">Name <span class="text-danger" aria-hidden="true">*</span></label>
                             <input type="text" class="form-control" id="registerName" required>
+                            <p class="form-text text-muted">Your name must be 2-30 characters long and can only contain letters, spaces, and hyphens.</p>
                         </div>
                         <div class="mb-3">
-                            <label for="registerEmail">Email</label>
+                            <label for="registerEmail">Email <span class="text-danger" aria-hidden="true">*</span></label>
                             <input type="email" class="form-control" id="registerEmail" required>
+                            <p class="form-text text-muted">Must be a valid email address.</p>
                         </div>
                         <div class="mb-3">
-                            <label for="registerPassword">Password</label>
+                            <label for="registerPassword">Password <span class="text-danger" aria-hidden="true">*</span></label>
                             <input type="password" class="form-control" id="registerPassword" required>
+                            <p class="form-text text-muted">Your password must be 8-20 characters long, contain letters and numbers, and must not contain spaces, special characters, or emoji.</p>
                         </div>
                         <button class="btn btn-dark w-100" type="submit">Register</button>
                     </form>

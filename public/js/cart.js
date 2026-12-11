@@ -51,6 +51,40 @@ function emptyCartHTML() {
 
 // ---------- reading and saving the cart ----------
 
+async function renderCheckoutSummary() {
+  const container = document.getElementById('checkout-summary');
+  if (!container) return;
+
+  const cart = getCart();
+  if (cart.length === 0) {
+    container.innerHTML = `<p>Your cart is empty.</p>`;
+    return;
+  }
+
+  const response = await fetch('/api/products');
+  const products = await response.json();
+
+  let rows = '';
+  let total = 0;
+  cart.forEach((item) => {
+    const product = products.find((p) => p.id === item.id);
+    if (product) {
+      rows += `<li class="d-flex justify-content-between">
+                 <span>${product.name} × ${item.qty}</span>
+                 <span>${euro(product.price * item.qty)}</span>
+               </li>`;
+      total += product.price * item.qty;
+    }
+  });
+
+  container.innerHTML = `<ul class="list-unstyled mb-3">${rows}</ul>
+                          <p class="fw-bold">Total: ${euro(total)}</p>`;
+}
+
+if (document.getElementById('checkout-summary')) {
+  renderCheckoutSummary();
+}
+
 // get the cart from localStorage (an empty list if nothing is saved yet)
 function getCart() {
   try {

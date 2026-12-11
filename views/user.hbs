@@ -1,33 +1,50 @@
 <main>
-    <h1>User</h1>
-    <p>Welcome, User!</p>
-
     <div class="container" style="max-width: 400px;">
-        <ul class="nav nav-pills nav-justified mb-4" id="userTab" role="tablist">
-            <li class="nav-item">
-                <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#login">Login</button>
-            </li>
-            <li class="nav-item">
-                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#register">Register</button>
-            </li>
-        </ul>
+        <div class="py-5">
+            <h1>User</h1>
+            <p class="text-muted">Welcome, User!</p>
 
-        <div class="tab-content">
-            <div class="tab-pane fade show active" id="login">
-                <form onsubmit="return false">
-                    <input type="email" class="form-control mb-3" placeholder="Email" required>
-                    <input type="password" class="form-control mb-3" placeholder="Password" required>
-                    <button class="btn btn-primary w-100" type="submit">Login</button>
-                </form>
-            </div>
+            <ul class="nav nav-pills nav-justified mb-4" id="userTab" role="tablist">
+                <li class="nav-item">
+                    <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#login">Login</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#register">Register</button>
+                </li>
+            </ul>
 
-            <div class="tab-pane fade" id="register">
-                <form onsubmit="return false">
-                    <input type="text" class="form-control mb-3" placeholder="Name" required>
-                    <input type="email" class="form-control mb-3" placeholder="Email" required>
-                    <input type="password" class="form-control mb-3" placeholder="Password" required>
-                    <button class="btn btn-success w-100" type="submit">Register</button>
-                </form>
+            <div class="tab-content">
+                <div class="tab-pane fade show active" id="login">
+                    <form onsubmit="return false">
+                        <div class="mb-3">
+                            <label for="loginEmail">Email</label>
+                            <input type="email" class="form-control" id="loginEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="loginPassword">Password</label>
+                            <input type="password" class="form-control" id="loginPassword" required>
+                        </div>
+                        <button class="btn btn-dark w-100" type="submit">Login</button>
+                    </form>
+                </div>
+
+                <div class="tab-pane fade" id="register">
+                    <form onsubmit="return false">
+                        <div class="mb-3">
+                            <label for="registerName">Name</label>
+                            <input type="text" class="form-control" id="registerName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerEmail">Email</label>
+                            <input type="email" class="form-control" id="registerEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerPassword">Password</label>
+                            <input type="password" class="form-control" id="registerPassword" required>
+                        </div>
+                        <button class="btn btn-dark w-100" type="submit">Register</button>
+                    </form>
+                </div>
             </div>
         </div>
     </div>

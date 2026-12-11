@@ -5,10 +5,6 @@ body {
     padding: 0px;
 }
 
-p {
-    color: blue;
-}
-
 
 /* Product Cart Styles */
 .card-img-top {
@@ -16,9 +12,10 @@ p {
     object-fit: cover;
 }
 
-.navbar-nav ms-auto mb-2 mb-lg-0 {
-    acive {
-        color: #ff0000;
-    }
+/* Cart message */
+[data-cart-message] {
+    color: green;
 }
+
+
 

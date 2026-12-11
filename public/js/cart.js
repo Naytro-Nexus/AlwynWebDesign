@@ -14,30 +14,33 @@ const CART_KEY = 'cart';
 // ---------- HTML templates: change these to restyle the cart page ----------
 
 // HTML for one row in the cart. "product" comes from products.json.
+
 function cartItemHTML(product, qty) {
   return `
-    <li class="cart-item">
-      <img src="${product.image}" alt="" width="80" height="80">
-      <div class="cart-item-details">
-        <a href="/product/${product.id}">${product.name}</a>
-        <p class="price">${euro(product.price)} each</p>
+    <li class="cart-item d-flex align-items-center gap-3 border-bottom py-3">
+      <img src="${product.image}" alt="" width="80" height="80" class="rounded">
+      <div class="cart-item-details flex-grow-1">
+        <a href="/product/${product.id}" class="text-dark fw-bold text-decoration-none">${product.name}</a>
+        <p class="price text-muted mb-0">${euro(product.price)} each</p>
       </div>
-      <label for="qty-${product.id}">Quantity</label>
-      <input type="number" id="qty-${product.id}" min="1" max="99"
-             value="${qty}" data-qty="${product.id}">
-      <p class="line-total">${euro(product.price * qty)}</p>
-      <button type="button" data-remove="${product.id}">
+      <div class="text-center">
+        <label for="qty-${product.id}" class="form-label small mb-1">Quantity</label>
+        <input type="number" id="qty-${product.id}" min="1" max="99"
+               value="${qty}" data-qty="${product.id}" class="form-control form-control-sm" style="width: 70px;">
+      </div>
+      <p class="line-total fw-bold mb-0" style="width: 80px; text-align: right;">${euro(product.price * qty)}</p>
+      <button type="button" data-remove="${product.id}" class="btn btn-outline-dark btn-sm">
         Remove <span class="visually-hidden">${product.name}</span>
       </button>
     </li>`;
 }
 
-// HTML for the total at the bottom of the cart
+// HTML for the summary at the bottom of the cart page
 function cartSummaryHTML(total) {
   return `
-    <div class="cart-summary">
-      <p>Total: <strong>${euro(total)}</strong></p>
-      <a href="/checkout" class="checkout-link">Go to checkout</a>
+    <div class="cart-summary d-flex justify-content-between align-items-center pt-4">
+      <p class="mb-0 fs-5">Total: <strong>${euro(total)}</strong></p>
+      <a href="/checkout" class="btn btn-dark checkout-link">Go to checkout</a>
     </div>`;
 }
 
@@ -140,7 +143,7 @@ async function renderCart() {
     }
   });
 
-  container.innerHTML = `<ul class="cart-list">${rows}</ul>` + cartSummaryHTML(total);
+  container.innerHTML = `<ul class="cart-list list-unstyled">${rows}</ul>` + cartSummaryHTML(total);
 }
 
 // ---------- listening for clicks and changes ----------

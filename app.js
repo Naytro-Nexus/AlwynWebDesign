@@ -34,7 +34,7 @@ const products = require('./data/products.json');
 // set the view engine to handlesbards
 app.set('view engine', 'hbs');
 // where to find all of the view
-app.set('views',  'views');
+app.set('views', 'views');
 
 
 // where to find static files - css, images, js
@@ -43,39 +43,33 @@ app.use(express.static('public'));
 
 // home page or home route
 app.get('/', (req, res) => {
-
-  // set active for navigation
-  state={home:true}
-  // set specifics for <head>
-  head={title: "Home"}
-  // pass object to to render in "index"
-  res.render('index', {state, head});
-  // send this to terminal where node app is running
-  console.log('home')
-
+  const featured = products.slice(0, 4);
+  state = { home: true };
+  head = { title: 'Home' };
+  res.render('index', { state, head, featured });
 });
 
 // contact route
 app.get('/contact', (req, res) => {
-    state={contact : true}
-    head={title:"Contact"}
-    res.render('contact', { state, head});
-    console.log('contact')
-  });
+  state = { contact: true }
+  head = { title: "Contact" }
+  res.render('contact', { state, head });
+  console.log('contact')
+});
 
-  // about route
-  app.get('/about', (req, res) => {
-  state={about:true}
-  head={title:"About"}
-  res.render('about', {state, head});
+// about route
+app.get('/about', (req, res) => {
+  state = { about: true }
+  head = { title: "About" }
+  res.render('about', { state, head });
   console.log('about')
 });
 
 // user route
 app.get('/user', (req, res) => {
-  state={user:true}
-  head={title:"User"}
-  res.render('user', {state, head});
+  state = { user: true }
+  head = { title: "User" }
+  res.render('user', { state, head });
   console.log('user')
 });
 
@@ -102,8 +96,8 @@ app.get('/product/:id', (req, res) => {
     return res.status(404).render('404', { head });
   }
 
- // const state = { shop: true };
- const state = {}
+  // const state = { shop: true };
+  const state = {}
   const head = { title: product.name };
   res.render('product', { state, head, product });
 });
@@ -132,6 +126,7 @@ app.get('/checkout', (req, res) => {
 app.get('/api/products', (req, res) => {
   res.json(products);
 });
+
 
 
 

@@ -1,3 +1,5 @@
+Name: Alwyn Cherian Thomas   Student Number: S00290380
+
 - install libraries required
 npm install
 - run the server

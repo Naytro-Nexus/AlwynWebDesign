@@ -43,16 +43,14 @@ app.use(express.static('public'));
 
 // home page or home route
 app.get('/', (req, res) => {
-  const featured = products.slice(0, 4);
-  state = { home: true };
-  head = { title: 'Home' };
+  const head = { title: 'Home', description: 'Home Brew — coffee beans and brewing gear, sourced for a smooth, satisfying morning.' };
   res.render('index', { state, head, featured });
 });
 
 // contact route
 app.get('/contact', (req, res) => {
   state = { contact: true }
-  head = { title: "Contact" }
+  head = { title: "Contact", description: 'Home Brew — coffee beans and brewing gear, sourced for a smooth, satisfying morning.' }
   res.render('contact', { state, head });
   console.log('contact')
 });
@@ -60,7 +58,7 @@ app.get('/contact', (req, res) => {
 // about route
 app.get('/about', (req, res) => {
   state = { about: true }
-  head = { title: "About" }
+  head = { title: "About", description: 'Home Brew — coffee beans and brewing gear, sourced for a smooth, satisfying morning.' }
   res.render('about', { state, head });
   console.log('about')
 });
@@ -68,7 +66,7 @@ app.get('/about', (req, res) => {
 // user route
 app.get('/user', (req, res) => {
   state = { user: true }
-  head = { title: "User" }
+  head = { title: "User", description: 'Home Brew — coffee beans and brewing gear, sourced for a smooth, satisfying morning.' }
   res.render('user', { state, head });
   console.log('user')
 });
@@ -77,7 +75,7 @@ app.get('/user', (req, res) => {
 // shop route - lists every product
 app.get('/shop', (req, res) => {
   const state = { shop: true };
-  const head = { title: 'Shop' };
+  const head = { title: 'Shop', description: 'Home Brew — coffee beans and brewing gear, sourced for a smooth, satisfying morning.' };
   // pass the whole products array to the "shop" view
   // the view loops over it with {{#each products}}
   res.render('shop', { state, head, products });

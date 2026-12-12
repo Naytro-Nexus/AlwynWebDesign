@@ -2,7 +2,7 @@
     --coffee-dark: #3b2418;
     --coffee-brown: #6f4e37;
     --coffee-cream: #f5ebe0;
-    --coffee-gold: #c9a05b;
+    --coffee-gold: #a67c00;
 }
 
 html,
@@ -13,9 +13,16 @@ body {
     font-family: 'Nunito Sans', sans-serif;
 }
 
-/* Text Styles */
+/* Herpo Styles */
+.hero-span {
+    color: var(--coffee-gold);
+}
 
-h1, h2, h3, .navbar-brand {
+/* Text Styles */
+h1,
+h2,
+h3,
+.navbar-brand {
     font-family: 'Fraunces', serif;
 }
 
@@ -45,18 +52,19 @@ h1, h2, h3, .navbar-brand {
 
 /* Footer Styles */
 .bg-body-tertiary {
-background-color: var(--coffee-cream) !important;
+    background-color: var(--coffee-cream) !important;
 }
 
-.footer-title{
+.footer-title {
     text-decoration: none;
     color: var(--coffee-dark);
 }
 
-.footer-link{
+.footer-link {
     text-decoration: none;
     color: var(--coffee-brown);
 }
+
 .footer-link:hover {
     color: var(--coffee-dark);
 }
@@ -96,14 +104,17 @@ background-color: var(--coffee-cream) !important;
     background-color: var(--coffee-dark);
     border-color: var(--coffee-dark);
 }
+
 .btn-dark:hover {
     background-color: var(--coffee-brown);
     border-color: var(--coffee-brown);
 }
+
 .btn-outline-dark {
     border-color: var(--coffee-brown);
     color: var(--coffee-brown);
 }
+
 .btn-outline-dark:hover {
     background-color: var(--coffee-brown);
     color: var(--coffee-cream);

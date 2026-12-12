@@ -5,8 +5,8 @@
     "category": "Beans",
     "description": "Smooth medium roast with notes of dark chocolate and caramel. 250g whole beans.",
     "price": 10.5,
-    "image": "/images/products/placeholder.svg",
-    "alt": "Placeholder image for Coffee Beans"
+    "image": "/images/products/coffee-beans (2).jpg",
+    "alt": "Bag of whole coffee beans"
   },
   {
     "id": "2",
@@ -14,8 +14,8 @@
     "category": "Gear",
     "description": "Ceramic cone dripper that brews bright, clean pour-over coffee. 02 size, 1-4 cups.",
     "price": 24.0,
-    "image": "/images/products/placeholder.svg",
-    "alt": "Placeholder image for V60 Dripper"
+    "image": "/images/products/v60-coffee-dripper (2).jpg",
+    "alt": "Ceramic V60 pour-over coffee dripper"
   },
   {
     "id": "3",
@@ -23,8 +23,8 @@
     "category": "Gear",
     "description": "Classic 8-cup French press with a durable stainless steel filter.",
     "price": 29.99,
-    "image": "/images/products/placeholder.svg",
-    "alt": "Placeholder image for French Press"
+    "image": "/images/products/french-press (2).jpg",
+    "alt": "Glass French press coffee maker"
   },
   {
     "id": "4",
@@ -32,8 +32,8 @@
     "category": "Gear",
     "description": "Adjustable ceramic burr grinder for everything from espresso to cold brew.",
     "price": 39.0,
-    "image": "/images/products/placeholder.svg",
-    "alt": "Placeholder image for Hand Coffee Grinder"
+    "image": "/images/products/hand-coffee-grinder (2).jpg",
+    "alt": "Manual hand coffee grinder"
   },
   {
     "id": "5",
@@ -41,8 +41,8 @@
     "category": "Gear",
     "description": "Classic stovetop espresso maker that brews rich, concentrated coffee. 6-cup capacity.",
     "price": 30.0,
-    "image": "/images/products/placeholder.svg",
-    "alt": "Placeholder image for Moka Pot"
+    "image": "/images/products/moka-pot (2).jpg",
+    "alt": "Stovetop moka pot espresso maker"
   },
   {
     "id": "6",
@@ -50,8 +50,8 @@
     "category": "Gear",
     "description": "1 litre stovetop kettle with a slim gooseneck spout for precise pouring.",
     "price": 34.5,
-    "image": "/images/products/placeholder.svg",
-    "alt": "Placeholder image for Gooseneck Kettle"
+    "image": "/images/products/gooseneck-kettle (2).jpg",
+    "alt": "Gooseneck pour-over kettle"
   },
   {
     "id": "7",
@@ -59,8 +59,8 @@
     "category": "Gear",
     "description": "Pack of 100 unbleached paper filters, sized for V60 and other pour-over drippers.",
     "price": 6.5,
-    "image": "/images/products/placeholder.svg",
-    "alt": "Placeholder image for Filter Papers"
+    "image": "/images/products/filter-paper (2).jpg",
+    "alt": "Pack of unbleached coffee filter papers"
   },
   {
     "id": "8",
@@ -68,7 +68,7 @@
     "category": "Gear",
     "description": "Set of two stoneware mugs with a matte glaze. 300ml capacity each.",
     "price": 14.0,
-    "image": "/images/products/placeholder.svg",
-    "alt": "Placeholder image for Mugs"
+    "image": "/images/products/mugs (2).jpg",
+    "alt": "Set of two stoneware coffee mugs"
   }
 ]
